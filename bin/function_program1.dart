@@ -232,6 +232,7 @@
 //   st.display();
 //   st1.display();
 // }
+//single inheritance
 // class Person{
 //   String? name;
 //   int? age;
@@ -256,4 +257,176 @@
 //   obj.schAdd="india";
 //   obj.display();
 //   obj.displaySchoolinfo();
+// }
+//multilevel inheritance
+// class Car{
+//   String? name;
+//   int? price;
+// }
+// class Tesla extends Car{
+//   void display(){
+//     print("Name:$name");
+//     print("price:$price");
+//   }
+// }
+// class Model3 extends Tesla{
+//   String? color;
+//   void display(){
+//     super.display();
+//     print("color:$color");
+//   }
+// }
+// void main(){
+//   Model3 ob=Model3();
+//   ob.name="ford";
+//   ob.price=130000;
+//   ob.color="grey";
+//   ob.display();
+// }
+//hierarchical inheritance
+// class Shape{
+//   double? d1;
+//   double? d2;
+// }
+// class Rectangle extends Shape{
+//   double area(){
+//     return d1!*d2!;
+//   }
+// }
+// class Triangle extends Shape{
+//   double area(){
+//     return 0.5 *d1! *d2!;
+//   }
+// }
+// void main(){
+//   Rectangle r=Rectangle();
+//   r.d1=5;
+//   r.d2=6;
+//   print("Area of rectangle=${r.area()}");
+//   Triangle t = Triangle();
+//   t.d1=12;
+//   t.d2 =10;
+//   print("Area of triangle=${t.area()}");
+// }
+//polymorphism
+// class Animal{
+//   void eat(){
+//     print("Animal is eating");
+  
+//   }
+// }
+// class Dog extends Animal{
+//   @override
+//   void eat(){
+//     print("Dog is eating");
+//   }
+// }
+// void main(){
+//   Animal a=Animal();
+//   a.eat();
+//   Dog d=Dog();
+//   d.eat();
+// }
+//method overriding
+// class Employee{
+//   void salary(){
+//     print("salary of employee is 15000");
+//   }
+// }
+// class Manager extends Employee{
+//   @override
+//   void salary(){
+//     print("salary of manager is 25000");
+//   }
+// }
+// class Developer extends Employee{
+//   @override
+//   void salary(){
+//     print("salary of developer is 35000");
+//   }
+// }
+// void main(){
+//   Employee emp=Employee();
+//   emp.salary();
+//   Manager m=Manager();
+//   m.salary();
+//   Developer d=Developer();
+//   d.salary();
+// }
+//encapsulation
+// class Employee{
+//   int? _id;
+//   String? _name;
+
+//   int getId(){
+//     return _id!;
+//   }
+//   String getName(){
+//     return _name!;
+//   }
+//   void setId(int id){
+//     this._id=id;
+//   }
+//   void setName(String name){
+//     this._name=name;
+//   }
+// }
+// void main(){
+//   Employee em=Employee();
+//   em.setId(1);
+//   em.setName("arya");
+//   print("Employee Id:${em.getId()}");
+//   print("employee name:${em.getName()}");
+//   }
+// class BankAccount{
+//   double? _balance;
+//   BankAccount(this._balance);
+//   double getBalance(){
+//     return _balance!;
+//   }
+//   void deposit(double amount){
+//     if(amount>0){
+//       _balance=_balance! + amount;
+//     }
+//   }
+//   void withdraw(double amount){
+//     if(amount>0 && amount <=_balance!){
+//       _balance=_balance!-amount;
+//     }
+//   }
+// }
+// void main(){
+//   BankAccount bk =BankAccount(2000);
+//   print("Initial balance:${bk.getBalance()}");
+//   bk.deposit(500);
+//   print("balance after deposit:${bk.getBalance()}");
+//   bk.withdraw(1000);
+//   print("balance after withdraw:${bk.getBalance()}");
+// }
+//Abstraction
+// abstract class Animal{
+//   void makeSound();
+//   void sleep(){
+//    print("zzzz");
+// }
+// }
+// class Dog extends Animal{
+//   @override
+//   void makeSound(){
+//     print("woof");
+//   }
+// }
+// class Cat extends Animal{
+//   @override
+//   void makeSound(){
+//     print("Meow");
+//   }
+// }
+// void main(){
+//   Dog d=Dog();
+//   Cat c=Cat();
+//   d.makeSound();
+//   d.sleep();
+//   c.makeSound();
+//   c.sleep();
 // }
